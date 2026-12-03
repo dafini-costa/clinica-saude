@@ -1,0 +1,80 @@
+.page-banner {
+  background: linear-gradient(100deg, var(--azul-escuro) 0%, var(--verde) 100%);
+  color: var(--branco);
+  text-align: center;
+  padding: 40px 0;
+}
+
+.page-banner__icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 16px;
+  background-color: var(--branco);
+  color: var(--azul-escuro);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-banner__title {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.appointments {
+  padding: 56px 0 80px;
+}
+
+.appointments__content {
+  max-width: 560px;
+}
+
+.appointment {
+  background-color: var(--branco);
+  border: 1px solid #d5dde5;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 32px;
+}
+
+.appointment__list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.appointment__item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.appointment__icon {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.btn--cancel {
+  display: block;
+  margin: 16px 0 0 auto;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background-color: transparent;
+  color: #8a2c2c;
+  border: 1px solid #8a2c2c;
+}
+
+.btn--cancel:hover {
+  background-color: #8a2c2c;
+  color: var(--branco);
+}
+
+.btn--full {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
