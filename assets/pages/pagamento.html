@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento | Clínica Saúde +</title>
+    <link rel="stylesheet" href="../css/pagamento.css">
+
+</head>
+
+<body>
+    <!-- cabecalho -->
+  <header class="cabecalho">
+    <div>
+      <a href="../index.html" class="cabecalho__logo">
+        <img src="../images/logo.png" alt="Logo Clínica Saúde +" width="120" height="58"></a>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="../index.html" class="menu__link">Home</a></li>
+          <li><a href="../index.html#servicos" class="menu__link">Serviços</a></li>
+          <li><a href="#contato" class="menu__link">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+    <main class="pagamento">
+        <section class="banner-pay">
+            <h1>Pagamento</h1>
+            <p>Confira os dados da consulta e escolha a forma de pagamento</p>
+        </section>
+
+    <!--dados da consulta-->
+    
+    <main class="container-pay">
+        <h2>Dados da consulta</h2>
+
+            <p>
+                <strong>Especialidade:</strong>
+                <span id="especialidade-pay"></span>
+            </p>
+
+            <p>
+                <strong>Profissional:</strong>
+                <span id="profissional-pay"></span>
+            </p>
+
+            <p>
+                <strong>Data:</strong>
+                <span id="data-consulta-pay"></span>
+            </p>
+
+            <p>
+                <strong>Horário:</strong>
+                <span id="horario-pay"></span>
+            </p>
+
+        </section>
+
+        <!--formas de pagamento-->
+
+        <section class="formas-pagamento">
+
+            <h2>Formas de pagamento</h2>
+
+            <p>Selecione uma opção:</p>
+
+            <label>
+                <input type="radio" name="pagamento" value="pix">
+                Pix
+            </label>
+
+            <label>
+                <input type="radio" name="pagamento" value="credito">
+                Cartão de crédito
+            </label>
+
+            <label>
+                <input type="radio" name="pagamento" value="dinheiro">
+                Pagamento Presencial
+            </label>
+
+            <!--Detalhes da forma de pagamento-->
+            <div id="detalhes-pagamento"></div>
+
+        </section>
+
+        <!--valor da consulta e confirmação-->
+        <section class="valor-consulta">
+
+            <h2>Valor da consulta:</h2>
+
+            <p id="valor-total"></p>
+
+            <button type="button" id="btn-confirmar">
+                Confirmar agendamento
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape" id="contato">
+
+      <div class="rodape__conteudo">
+        <h4>Contato</h4>
+        <ul class="rodape__lista">
+          <li>Rua Esperança, Nº 127 – Bela Vista</li>
+          <li>Guanambi – BA</li>
+          <li>(77) 99999-9999</li>
+          <li>contato@clinicasaudemais.com.br</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="rodape__titulo">Receba novidades</h4>
+        <form class="rodape__form" id="formNewsletter" novalidate>
+          <input type="email" class="rodape__input" id="emailNewsletter" placeholder="Seu e-mail">
+          <button type="submit" class="btn btn--primario">Enviar</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="rodape__logo">
+       <p>© Clínica Saúde + | Todos os direitos reservados.</p>
+       <img src="../images/logo.png" alt="Logo Clínica Saúde +" class="rodape__logo" width="120" height="56">
+    </div>
+   
+    </footer>
+  </footer>
+    
+    <script src="../scripts/pagamento.js"></script>
+</body>
+</html>
