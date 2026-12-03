@@ -211,3 +211,149 @@ color: gray;
     margin: auto;
 }
 
+
+/* Rodapé */
+
+.rodape {
+    background-color: #1d456b;
+    color: #ffffff;
+    width: 100%;
+    padding: 25px 0 0;
+    box-sizing: border-box;
+}
+
+.rodape__conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 0 12px 25px;
+}
+
+/* Marca da clínica */
+
+.rodape__identidade {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.rodape__identidade img {
+    width: 90px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.rodape__marca h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.rodape__texto {
+    font-size: 0.82rem;
+    color: #d2d8ed;
+    line-height: 1.5;
+    margin-bottom: 12px;
+    max-width: 230px;
+}
+
+/* Botão agendar */
+
+.rodape__botao {
+    display: inline-block;
+    background: #408bc6;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 14px 23px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Contato */
+
+.rodape__titulo {
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.rodape__lista {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.rodape__lista li {
+    font-size: 0.82rem;
+    color: #d2d8ed;
+    margin-bottom: 8px;
+}
+
+/* Newsletter */
+
+.rodape__form {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+}
+
+.rodape__input {
+    flex: 1;
+    min-width: 0;
+    height: 40px;
+    padding: 0 10px;
+    border: none;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn--primario {
+    width: 85px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    background: #408bc6;
+    color: #ffffff;
+    font: 600 0.85rem 'Poppins', sans-serif;
+    cursor: pointer;
+}
+
+.rodape__mensagem {
+    margin-top: 8px;
+    font-size: 0.8rem;
+}
+
+/* Direitos reservados */
+
+.rodape__inferior {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding: 15px 10px;
+    text-align: center;
+    font-size: 0.75rem;
+    color: #d2d8ed;
+}
+
+/* Responsividade */
+
+@media (min-width: 769px) {
+
+    .rodape__conteudo {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 30px;
+        padding: 20px 40px 35px;
+        align-items: center;
+    }
+
+    .rodape__inferior {
+        padding: 18px;
+    }
+
+}
+
+
