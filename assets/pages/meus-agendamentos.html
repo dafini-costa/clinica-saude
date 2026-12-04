@@ -16,21 +16,18 @@
 </head>
  <body>
 
-  <header class="header">
-    <div class="container header__content">
+  <header class="cabecalho">
+    <div>
+      <a href="../index.html" class="cabecalho__logo">
+        <img src="../images/logo.png" alt="Logo Clínica Saúde +" width="120" height="58"></a>
 
-      <a href="../../index.html" class="logo">
-        <img src="../images/logo.svg" alt="Clínica Saúde+">
-      </a>
-
-      <nav class="nav" aria-label="Navegação principal">
-        <a href="../../index.html" class="nav__link">Home</a>
-        <a href="../../index.html#servicos" class="nav__link">Serviços</a>
-        <a href="../../index.html#contato" class="nav__link">Contato</a>
-        <a href="meus-agendamentos.html" class="btn btn--outline" aria-current="page">Meus agendamentos</a>
-        <a href="agendamento.html" class="btn btn--primary">Agendar consulta</a>
+      <nav class="nav">
+        <ul>
+          <li><a href="../index.html" class="menu__link">Home</a></li>
+          <li><a href="../index.html#servicos" class="menu__link">Serviços</a></li>
+          <li><a href="#contato" class="menu__link">Contato</a></li>
+        </ul>
       </nav>
-
     </div>
   </header>
 
@@ -134,56 +131,33 @@
 
 </main>
 
-  <footer class="footer" id="contato">
+  <footer class="rodape" id="contato">
 
-    <div class="container footer__content">
-
-      <div class="footer__about">
-        <h2 class="footer__logo">Clínica Saúde+</h2>
-        <p>Cuidando de você em todas as fases da vida.</p>
-        <a href="agendamento.html" class="btn btn--primary">
-          Agendar consulta
-        </a>
+      <div class="rodape__conteudo">
+        <h4>Contato</h4>
+        <ul class="rodape__lista">
+          <li>Rua Esperança, Nº 127 – Bela Vista</li>
+          <li>Guanambi – BA</li>
+          <li>(77) 99999-9999</li>
+          <li>contato@clinicasaudemais.com.br</li>
+        </ul>
       </div>
 
-      <div class="footer__contact">
-        <h3>Contato</h3>
-
-        <address>
-          <p>Rua Esperança, Nº 127 – Bela Vista</p>
-          <p>Guanambi – BA</p>
-          <p>(77) 99999-9999</p>
-          <p>contato@clinicasaudemais.com.br</p>
-        </address>
-      </div>
-
-      <div class="footer__newsletter">
-        <h3>Receba novidades</h3>
-
-        <form class="newsletter-form">
-          <label class="visually-hidden" for="newsletter-email">
-            Seu e-mail
-          </label>
-
-          <input
-            id="newsletter-email"
-            type="email"
-            placeholder="Seu e-mail"
-            required
-          >
-
-          <button type="submit" class="btn btn--primary">
-            Enviar
-          </button>
+      <div>
+        <h4 class="rodape__titulo">Receba novidades</h4>
+        <form class="rodape__form" id="formNewsletter" novalidate>
+          <input type="email" class="rodape__input" id="emailNewsletter" placeholder="Seu e-mail">
+          <button type="submit" class="btn btn--primario">Enviar</button>
         </form>
       </div>
-
     </div>
-
-    <div class="footer__bottom">
-      <p>© 2026 Clínica Saúde+. Todos os direitos reservados.</p>
+    
+    <div class="rodape__logo">
+       <p>© Clínica Saúde + | Todos os direitos reservados.</p>
+       <img src="../images/logo.png" alt="Logo Clínica Saúde +" class="rodape__logo" width="120" height="56">
     </div>
-
+   
+    </footer>
   </footer>
   <script src="../scripts/meus-agendamentos.js"></script>
 </body>
